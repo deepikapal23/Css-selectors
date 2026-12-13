@@ -1,0 +1,78 @@
+/* Step 3: Set the page background colour */
+body {
+    background-color: #f2f5f9;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Step 5: Dark blue text for every element with class="head" */
+.head {
+    color: darkblue;
+}
+
+/* Step 6: Lime background for the second heading with id="bglime" */
+#bglime {
+    background-color: lime;
+    padding: 10px;
+}
+
+/* Step 7: Red text for the second heading */
+h2.head {
+    color: red;
+}
+
+/* Step 8: White text for all paragraphs, using only the p selector */
+p {
+    color: white;
+    background-color: #34495e;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+/* Step 9: Green text for the second paragraph */
+#para {
+    color: green;
+}
+
+/* Step 10: Black, larger text for the text nested inside paragraph two */
+#para span {
+    color: black;
+    font-size: 20px;
+}
+
+/* Step 11: Style both lists without adding classes or inline CSS */
+ol {
+    background-color: #e8f0fe;
+    padding: 18px 18px 18px 40px;
+    border-left: 5px solid #2457a6;
+    border-radius: 6px;
+}
+
+ul {
+    background-color: #e8f5e9;
+    padding: 18px 18px 18px 40px;
+    border-left: 5px solid #2e7d32;
+    border-radius: 6px;
+}
+
+li {
+    padding: 5px;
+    margin: 3px 0;
+}
+
+ol li:nth-child(odd) {
+    color: #173b75;
+}
+
+ul li:nth-child(even) {
+    color: #1b5e20;
+}
+
+section {
+    margin-top: 28px;
+}
+
+h1, h2, h3 {
+    margin-bottom: 12px;
+}
